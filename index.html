@@ -8,12 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap">
-<link rel="preload" href="fonts/baloo-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="js/engine.js" as="script">
+<link rel="preload" href="fonts/baloo-800.woff2?v=20261214" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="js/engine.js?v=20261214" as="script">
 <style>
-@font-face{font-family:"Baloo Bhaijaan 2";src:url(fonts/baloo-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Baloo Bhaijaan 2";src:url(fonts/baloo-700.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Baloo Bhaijaan 2";src:url(fonts/baloo-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Baloo Bhaijaan 2";src:url(fonts/baloo-500.woff2?v=20261214) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Baloo Bhaijaan 2";src:url(fonts/baloo-700.woff2?v=20261214) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Baloo Bhaijaan 2";src:url(fonts/baloo-800.woff2?v=20261214) format("woff2");font-weight:800;font-display:swap}
 /* Coffee corner studio in three steps: design, colours, review.
    Phone: header, steps, the corner, its tool bar, the step panel and one button at the bottom.
    Desktop: the step panel on the right, the corner fills the rest. */
@@ -70,7 +70,7 @@ svg{flex:none}
 .flogo img{height:40px;width:auto;display:block}
 .loading{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:var(--stage);transition:opacity .5s}
 .loading.done{opacity:0;pointer-events:none}
-.loading .sp,.wait .sp{width:46px;height:46px;background:url(brand/mark_brown.svg) center/contain no-repeat;animation:beat 1.1s ease-in-out infinite}
+.loading .sp,.wait .sp{width:46px;height:46px;background:url(brand/mark_brown.svg?v=20261214) center/contain no-repeat;animation:beat 1.1s ease-in-out infinite}
 @keyframes beat{50%{transform:scale(.86);opacity:.55}}
 .failbox{max-width:260px;text-align:center;font-weight:600;color:var(--brand);font-size:.9rem}
 .failbox small{display:block;font-weight:400;color:var(--muted);margin-top:4px}
@@ -346,7 +346,7 @@ ol.how a{flex:none;height:34px;padding:0 14px;border-radius:10px;background:var(
 <body>
 <div class="app" id="app">
   <header class="top">
-    <a class="logo" href="#" aria-label="عالم الكوفي"><img class="mk" src="brand/mark_brown.svg" alt="" width="36" height="42"><img class="wm" src="brand/wordmark_brown.svg" alt="عالم الكوفي COFFEE WORLD" width="92" height="26"></a>
+    <a class="logo" href="#" aria-label="عالم الكوفي"><img class="mk" src="brand/mark_brown.svg?v=20261214" alt="" width="36" height="42"><img class="wm" src="brand/wordmark_brown.svg?v=20261214" alt="عالم الكوفي COFFEE WORLD" width="92" height="26"></a>
     <span class="sp"></span>
     <nav class="steps-nav" id="stepsNav" aria-label="الخطوات">
       <button type="button" data-go="1"><i>1</i><span>التصميم</span></button><span class="ln"></span>
@@ -429,7 +429,7 @@ ol.how a{flex:none;height:34px;padding:0 14px;border-radius:10px;background:var(
         <canvas id="c" aria-label="معاينة الركن، اسحب للتدوير"></canvas>
         <div class="gobo" id="gobo" aria-hidden="true"></div>
         <div class="ov sku" id="pSku"></div>
-        <div class="ov flogo"><img src="brand/logo_full_brown.svg" alt="عالم الكوفي"></div>
+        <div class="ov flogo"><img src="brand/logo_full_brown.svg?v=20261214" alt="عالم الكوفي"></div>
         <button type="button" class="ov expand" id="expand" aria-label="ملء الشاشة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button>
         <div class="ov state" id="stateLbl" hidden></div>
         <div class="ov dimsov" id="dimsOv" aria-hidden="true"></div>
@@ -473,8 +473,8 @@ ol.how a{flex:none;height:34px;padding:0 14px;border-radius:10px;background:var(
   </div>
 </div></div>
 
-<script src="js/data.js" defer></script>
-<script src="js/engine.js" defer></script>
-<script src="js/app.js" defer></script>
+<script src="js/data.js?v=20261214" defer></script>
+<script src="js/engine.js?v=20261214" defer></script>
+<script src="js/app.js?v=20261214" defer></script>
 </body>
 </html>
